@@ -1,0 +1,10 @@
+{
+  "suite": "potential",
+  "size": 8,
+  "dtype": "float32",
+  "device": "cuda:0",
+  "warmup": 3,
+  "repeats": 10,
+  "atol": 0.005,
+  "rtol": 0.0003
+}

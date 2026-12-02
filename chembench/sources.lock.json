@@ -1,0 +1,21 @@
+{
+  "fastpo": {
+    "url": "https://github.com/hpcSSG/FastPo.git",
+    "commit": "d2217898d6104a98048a263a7459dce83656403f",
+    "entry": "benchmark/benchmark.py",
+    "license": "No root license observed; materialize upstream, do not redistribute"
+  },
+  "fastest": {
+    "url": "https://github.com/hpcSSG/FastEST.git",
+    "commit": "c196077adabce0d66dbdf445cff9a695cf039b45",
+    "entry": "benchmark/cuest/run_suite.py",
+    "license": "No root license observed; materialize upstream, do not redistribute"
+  },
+  "fasteq": {
+    "url": "https://github.com/hpcSSG/FastEq.git",
+    "commit": "feb4d744874478c3466d7e043f945b2b553ca0c8",
+    "entry": "benchmark/benchmark_mace_off_operators.py",
+    "license": "See upstream LICENSES and component notices",
+    "known_limit": "Pinned entry imports _operator_sweep, absent from upstream tree; operator adapters run independently"
+  }
+}

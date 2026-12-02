@@ -1,0 +1,282 @@
+[
+  {
+    "operator": "harmonic_bond",
+    "size": 8,
+    "energy_max_abs": 3.612231858407533e-06,
+    "forces_max_abs": 0.00020672374529340232,
+    "metadata": {
+      "backend": "nv_openmm_plugin",
+      "platform": "CUDA",
+      "operator": "harmonic_bond",
+      "measurement": "force-group energy and forces including host transfer",
+      "isolation": "bonded force group",
+      "backend_evidence": "plugin NonbondedForce installed; CUPO_PLUGIN_BONDED=1; bonded routing delegated to plugin",
+      "size_particles": 16
+    }
+  },
+  {
+    "operator": "harmonic_angle",
+    "size": 8,
+    "energy_max_abs": 1.0312918518273761e-05,
+    "forces_max_abs": 0.0026470472645740983,
+    "metadata": {
+      "backend": "nv_openmm_plugin",
+      "platform": "CUDA",
+      "operator": "harmonic_angle",
+      "measurement": "force-group energy and forces including host transfer",
+      "isolation": "bonded force group",
+      "backend_evidence": "plugin NonbondedForce installed; CUPO_PLUGIN_BONDED=1; bonded routing delegated to plugin",
+      "size_particles": 24
+    }
+  },
+  {
+    "operator": "periodic_torsion",
+    "size": 8,
+    "energy_max_abs": 9.698429437321465e-07,
+    "forces_max_abs": 0.00011239509153071481,
+    "metadata": {
+      "backend": "nv_openmm_plugin",
+      "platform": "CUDA",
+      "operator": "periodic_torsion",
+      "measurement": "force-group energy and forces including host transfer",
+      "isolation": "bonded force group",
+      "backend_evidence": "plugin NonbondedForce installed; CUPO_PLUGIN_BONDED=1; bonded routing delegated to plugin",
+      "size_particles": 32
+    }
+  },
+  {
+    "operator": "coulomb_lj_pair",
+    "size": 8,
+    "energy_max_abs": 1.1319369846773952e-05,
+    "forces_max_abs": 0.00012038385523993611,
+    "metadata": {
+      "backend": "nv_openmm_plugin",
+      "platform": "CUDA",
+      "operator": "coulomb_lj_pair",
+      "measurement": "force-group energy and forces including host transfer",
+      "isolation": "specified disjoint pair exceptions",
+      "backend_evidence": "plugin NonbondedForce installed; CUPO_PLUGIN_BONDED=1; bonded routing delegated to plugin",
+      "size_particles": 16
+    }
+  },
+  {
+    "operator": "cell_list",
+    "size": 8,
+    "energy_max_abs": 4.154771563458226e-07,
+    "forces_max_abs": 0.00011057546969794885,
+    "metadata": {
+      "backend": "libcupo C ABI",
+      "operator": "cell_list",
+      "isolation": "independent native stage",
+      "validation_scope": "untimed downstream physical output",
+      "dtype": "float32",
+      "size_particles": 8,
+      "mesh": 32,
+      "timing_includes": "ctypes dispatch; direct prepare/execute/finish or interpolation accumulator clear"
+    }
+  },
+  {
+    "operator": "direct_space",
+    "size": 8,
+    "energy_max_abs": 4.154771563458226e-07,
+    "forces_max_abs": 0.00011057546969794885,
+    "metadata": {
+      "backend": "libcupo C ABI",
+      "operator": "direct_space",
+      "isolation": "independent native stage",
+      "validation_scope": "untimed downstream physical output",
+      "dtype": "float32",
+      "size_particles": 8,
+      "mesh": 32,
+      "timing_includes": "ctypes dispatch; direct prepare/execute/finish or interpolation accumulator clear"
+    }
+  },
+  {
+    "operator": "spread",
+    "size": 8,
+    "energy_max_abs": 2.4581536797185777e-05,
+    "forces_max_abs": 0.0013312358786983225,
+    "metadata": {
+      "backend": "libcupo C ABI",
+      "operator": "spread",
+      "isolation": "independent native stage",
+      "validation_scope": "untimed downstream physical output",
+      "dtype": "float32",
+      "size_particles": 8,
+      "mesh": 32,
+      "timing_includes": "ctypes dispatch; direct prepare/execute/finish or interpolation accumulator clear"
+    }
+  },
+  {
+    "operator": "convolve",
+    "size": 8,
+    "energy_max_abs": 2.4581536797185777e-05,
+    "forces_max_abs": 0.0013312358786983225,
+    "metadata": {
+      "backend": "libcupo C ABI",
+      "operator": "convolve",
+      "isolation": "independent native stage",
+      "validation_scope": "untimed downstream physical output",
+      "dtype": "float32",
+      "size_particles": 8,
+      "mesh": 32,
+      "timing_includes": "ctypes dispatch; direct prepare/execute/finish or interpolation accumulator clear"
+    }
+  },
+  {
+    "operator": "interpolate",
+    "size": 8,
+    "energy_max_abs": 2.4581536797185777e-05,
+    "forces_max_abs": 0.0013312358786983225,
+    "metadata": {
+      "backend": "libcupo C ABI",
+      "operator": "interpolate",
+      "isolation": "independent native stage",
+      "validation_scope": "untimed downstream physical output",
+      "dtype": "float32",
+      "size_particles": 8,
+      "mesh": 32,
+      "timing_includes": "ctypes dispatch; direct prepare/execute/finish or interpolation accumulator clear"
+    }
+  },
+  {
+    "operator": "harmonic_bond",
+    "size": 32,
+    "energy_max_abs": 1.8966880460213886e-05,
+    "forces_max_abs": 0.0018285804391577898,
+    "metadata": {
+      "backend": "nv_openmm_plugin",
+      "platform": "CUDA",
+      "operator": "harmonic_bond",
+      "measurement": "force-group energy and forces including host transfer",
+      "isolation": "bonded force group",
+      "backend_evidence": "plugin NonbondedForce installed; CUPO_PLUGIN_BONDED=1; bonded routing delegated to plugin",
+      "size_particles": 64
+    }
+  },
+  {
+    "operator": "harmonic_angle",
+    "size": 32,
+    "energy_max_abs": 0.00028099879548548756,
+    "forces_max_abs": 0.0076434771355309294,
+    "metadata": {
+      "backend": "nv_openmm_plugin",
+      "platform": "CUDA",
+      "operator": "harmonic_angle",
+      "measurement": "force-group energy and forces including host transfer",
+      "isolation": "bonded force group",
+      "backend_evidence": "plugin NonbondedForce installed; CUPO_PLUGIN_BONDED=1; bonded routing delegated to plugin",
+      "size_particles": 96
+    }
+  },
+  {
+    "operator": "periodic_torsion",
+    "size": 32,
+    "energy_max_abs": 2.200288844278475e-05,
+    "forces_max_abs": 0.0015770080003605358,
+    "metadata": {
+      "backend": "nv_openmm_plugin",
+      "platform": "CUDA",
+      "operator": "periodic_torsion",
+      "measurement": "force-group energy and forces including host transfer",
+      "isolation": "bonded force group",
+      "backend_evidence": "plugin NonbondedForce installed; CUPO_PLUGIN_BONDED=1; bonded routing delegated to plugin",
+      "size_particles": 128
+    }
+  },
+  {
+    "operator": "coulomb_lj_pair",
+    "size": 32,
+    "energy_max_abs": 5.982790236203073e-05,
+    "forces_max_abs": 0.0012925971007931025,
+    "metadata": {
+      "backend": "nv_openmm_plugin",
+      "platform": "CUDA",
+      "operator": "coulomb_lj_pair",
+      "measurement": "force-group energy and forces including host transfer",
+      "isolation": "specified disjoint pair exceptions",
+      "backend_evidence": "plugin NonbondedForce installed; CUPO_PLUGIN_BONDED=1; bonded routing delegated to plugin",
+      "size_particles": 64
+    }
+  },
+  {
+    "operator": "cell_list",
+    "size": 32,
+    "energy_max_abs": 2.3362507750590567e-07,
+    "forces_max_abs": 0.0001777288424940071,
+    "metadata": {
+      "backend": "libcupo C ABI",
+      "operator": "cell_list",
+      "isolation": "independent native stage",
+      "validation_scope": "untimed downstream physical output",
+      "dtype": "float32",
+      "size_particles": 32,
+      "mesh": 32,
+      "timing_includes": "ctypes dispatch; direct prepare/execute/finish or interpolation accumulator clear"
+    }
+  },
+  {
+    "operator": "direct_space",
+    "size": 32,
+    "energy_max_abs": 2.3362507750590567e-07,
+    "forces_max_abs": 0.0001777288424940071,
+    "metadata": {
+      "backend": "libcupo C ABI",
+      "operator": "direct_space",
+      "isolation": "independent native stage",
+      "validation_scope": "untimed downstream physical output",
+      "dtype": "float32",
+      "size_particles": 32,
+      "mesh": 32,
+      "timing_includes": "ctypes dispatch; direct prepare/execute/finish or interpolation accumulator clear"
+    }
+  },
+  {
+    "operator": "spread",
+    "size": 32,
+    "energy_max_abs": 6.742733211240193e-05,
+    "forces_max_abs": 0.0014639319059357447,
+    "metadata": {
+      "backend": "libcupo C ABI",
+      "operator": "spread",
+      "isolation": "independent native stage",
+      "validation_scope": "untimed downstream physical output",
+      "dtype": "float32",
+      "size_particles": 32,
+      "mesh": 32,
+      "timing_includes": "ctypes dispatch; direct prepare/execute/finish or interpolation accumulator clear"
+    }
+  },
+  {
+    "operator": "convolve",
+    "size": 32,
+    "energy_max_abs": 6.742733211240193e-05,
+    "forces_max_abs": 0.0014639319059357447,
+    "metadata": {
+      "backend": "libcupo C ABI",
+      "operator": "convolve",
+      "isolation": "independent native stage",
+      "validation_scope": "untimed downstream physical output",
+      "dtype": "float32",
+      "size_particles": 32,
+      "mesh": 32,
+      "timing_includes": "ctypes dispatch; direct prepare/execute/finish or interpolation accumulator clear"
+    }
+  },
+  {
+    "operator": "interpolate",
+    "size": 32,
+    "energy_max_abs": 6.742733211240193e-05,
+    "forces_max_abs": 0.0014639319059357447,
+    "metadata": {
+      "backend": "libcupo C ABI",
+      "operator": "interpolate",
+      "isolation": "independent native stage",
+      "validation_scope": "untimed downstream physical output",
+      "dtype": "float32",
+      "size_particles": 32,
+      "mesh": 32,
+      "timing_includes": "ctypes dispatch; direct prepare/execute/finish or interpolation accumulator clear"
+    }
+  }
+]
