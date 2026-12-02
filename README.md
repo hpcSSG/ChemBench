@@ -1,12 +1,14 @@
 # ChemBench
 
 GPU operator benchmarks for cuEquivariance, cuPotential and cuEST, together with
-pinned application benchmarks from FastEq, FastPo and FastEST.
+pinned application benchmarks from FastEq, FastPo and FastEST, and the vendored
+NVIDIA ALCHEMI Toolkit-Ops benchmark suite.
 
 ChemBench brings **26 operator families** into a shared structure, command-line
 interface and output format. See the [coverage matrix](docs/coverage.md) and
 validation records in `reports/` for implemented and verified workloads.
-NVIDIA ALCHEMI is outside the scope of this version.
+The additional NVIDIA ALCHEMI workloads are available through their upstream
+entry points, separately from this 26-family catalog.
 
 ## Quick start
 
@@ -56,6 +58,23 @@ from its published tree. The launcher reports this explicitly; the corresponding
 four operator families can run through the standalone adapters in this repository.
 See [upstream integration](docs/upstream.md) for details.
 
+## NVIDIA ALCHEMI Toolkit-Ops
+
+The complete upstream benchmark directory is included at
+[`third_party/nvalchemi-toolkit-ops/benchmarks`](third_party/nvalchemi-toolkit-ops/benchmarks).
+It covers neighbor lists, electrostatics, dispersion, dynamics and segment
+operations. The snapshot is pinned to commit `834ba910`, with its Apache-2.0
+license, required DFT-D3 helper and file hashes preserved.
+
+See the [setup and running instructions](third_party/nvalchemi-toolkit-ops/README.md).
+This suite requires a separate environment with Python 3.11+ and matching upstream
+GPU dependencies. Its workloads retain upstream entry points and output formats.
+
+```bash
+cd third_party/nvalchemi-toolkit-ops
+python -m benchmarks.benchmark_suite --help
+```
+
 ## Repository layout
 
 ```text
@@ -68,4 +87,5 @@ configs/                      Smoke configurations for the three suites
 tests/                        CPU contract tests and optional GPU tests
 reports/                      Validation records and limitations
 docs/                         Environments, coverage, methods and provenance
+third_party/nvalchemi-toolkit-ops/  Pinned NVIDIA ALCHEMI benchmarks and license
 ```

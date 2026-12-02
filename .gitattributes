@@ -1,0 +1,2 @@
+# Preserve upstream snapshot bytes for reproducible SHA256 verification.
+third_party/nvalchemi-toolkit-ops/** -text
