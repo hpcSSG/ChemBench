@@ -1,0 +1,619 @@
+{
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "physical_gpu": 1,
+  "visible_devices": "1",
+  "package_path": "/home/malixian/workspace/four-ops-20261116/native-wheel/cuequivariance_torch/__init__.py",
+  "versions": {
+    "torch": "2.7.0+cu128",
+    "cuequivariance": "0.8.0",
+    "cuequivariance-torch": "0.8.0",
+    "cuequivariance-ops-torch-cu12": "0.8.0"
+  },
+  "cases": [
+    {
+      "operator": "batchnorm",
+      "dtype": "float32",
+      "size": 4,
+      "seed": 0,
+      "metadata": {
+        "operator": "batchnorm",
+        "size": 4,
+        "seed": 0,
+        "dtype": "float32",
+        "device": "cuda:0",
+        "irreps": "16x0e + 16x1o + 16x2e",
+        "implementation": "cuequivariance_torch",
+        "method": "native",
+        "package_path": "/home/malixian/workspace/four-ops-20261116/native-wheel/cuequivariance_torch/__init__.py",
+        "reference": "cuEquivariance CPU PyTorch naive; not independent e3nn"
+      },
+      "inputs": [
+        {
+          "shape": [
+            4,
+            144
+          ],
+          "dtype": "torch.float32"
+        }
+      ],
+      "output_shape": [
+        4,
+        144
+      ],
+      "max_abs_error": 9.5367431640625e-07,
+      "status": "pass"
+    },
+    {
+      "operator": "cwtp",
+      "dtype": "float32",
+      "size": 4,
+      "seed": 0,
+      "metadata": {
+        "operator": "cwtp",
+        "size": 4,
+        "seed": 0,
+        "dtype": "float32",
+        "device": "cuda:0",
+        "irreps": "16x0e + 16x1o + 16x2e",
+        "implementation": "cuequivariance_torch",
+        "method": "fused_tp",
+        "package_path": "/home/malixian/workspace/four-ops-20261116/native-wheel/cuequivariance_torch/__init__.py",
+        "reference": "cuEquivariance CPU PyTorch naive; not independent e3nn"
+      },
+      "inputs": [
+        {
+          "shape": [
+            4,
+            144
+          ],
+          "dtype": "torch.float32"
+        },
+        {
+          "shape": [
+            4,
+            144
+          ],
+          "dtype": "torch.float32"
+        }
+      ],
+      "output_shape": [
+        4,
+        20736
+      ],
+      "max_abs_error": 1.9073486328125e-06,
+      "status": "pass"
+    },
+    {
+      "operator": "fctp",
+      "dtype": "float32",
+      "size": 4,
+      "seed": 0,
+      "metadata": {
+        "operator": "fctp",
+        "size": 4,
+        "seed": 0,
+        "dtype": "float32",
+        "device": "cuda:0",
+        "irreps": "16x0e + 16x1o + 16x2e",
+        "implementation": "cuequivariance_torch",
+        "method": "fused_tp",
+        "package_path": "/home/malixian/workspace/four-ops-20261116/native-wheel/cuequivariance_torch/__init__.py",
+        "reference": "cuEquivariance CPU PyTorch naive; not independent e3nn"
+      },
+      "inputs": [
+        {
+          "shape": [
+            4,
+            144
+          ],
+          "dtype": "torch.float32"
+        },
+        {
+          "shape": [
+            4,
+            144
+          ],
+          "dtype": "torch.float32"
+        }
+      ],
+      "output_shape": [
+        4,
+        144
+      ],
+      "max_abs_error": 1.3113021850585938e-06,
+      "status": "pass"
+    },
+    {
+      "operator": "inversion",
+      "dtype": "float32",
+      "size": 4,
+      "seed": 0,
+      "metadata": {
+        "operator": "inversion",
+        "size": 4,
+        "seed": 0,
+        "dtype": "float32",
+        "device": "cuda:0",
+        "irreps": "16x0e + 16x1o + 16x2e",
+        "implementation": "cuequivariance_torch",
+        "method": "uniform_1d",
+        "package_path": "/home/malixian/workspace/four-ops-20261116/native-wheel/cuequivariance_torch/__init__.py",
+        "reference": "cuEquivariance CPU PyTorch naive; not independent e3nn"
+      },
+      "inputs": [
+        {
+          "shape": [
+            4,
+            144
+          ],
+          "dtype": "torch.float32"
+        }
+      ],
+      "output_shape": [
+        4,
+        144
+      ],
+      "max_abs_error": 0.0,
+      "status": "pass"
+    },
+    {
+      "operator": "linear",
+      "dtype": "float32",
+      "size": 4,
+      "seed": 0,
+      "metadata": {
+        "operator": "linear",
+        "size": 4,
+        "seed": 0,
+        "dtype": "float32",
+        "device": "cuda:0",
+        "irreps": "16x0e + 16x1o + 16x2e",
+        "implementation": "cuequivariance_torch",
+        "method": "fused_tp",
+        "package_path": "/home/malixian/workspace/four-ops-20261116/native-wheel/cuequivariance_torch/__init__.py",
+        "reference": "cuEquivariance CPU PyTorch naive; not independent e3nn"
+      },
+      "inputs": [
+        {
+          "shape": [
+            4,
+            144
+          ],
+          "dtype": "torch.float32"
+        }
+      ],
+      "output_shape": [
+        4,
+        144
+      ],
+      "max_abs_error": 4.76837158203125e-07,
+      "status": "pass"
+    },
+    {
+      "operator": "rotation",
+      "dtype": "float32",
+      "size": 4,
+      "seed": 0,
+      "metadata": {
+        "operator": "rotation",
+        "size": 4,
+        "seed": 0,
+        "dtype": "float32",
+        "device": "cuda:0",
+        "irreps": "16x0e + 16x1o + 16x2e",
+        "implementation": "cuequivariance_torch",
+        "method": "uniform_1d",
+        "package_path": "/home/malixian/workspace/four-ops-20261116/native-wheel/cuequivariance_torch/__init__.py",
+        "reference": "cuEquivariance CPU PyTorch naive; not independent e3nn"
+      },
+      "inputs": [
+        {
+          "shape": [
+            4
+          ],
+          "dtype": "torch.float32"
+        },
+        {
+          "shape": [
+            4
+          ],
+          "dtype": "torch.float32"
+        },
+        {
+          "shape": [
+            4
+          ],
+          "dtype": "torch.float32"
+        },
+        {
+          "shape": [
+            4,
+            144
+          ],
+          "dtype": "torch.float32"
+        }
+      ],
+      "output_shape": [
+        4,
+        144
+      ],
+      "max_abs_error": 5.960464477539062e-07,
+      "status": "pass"
+    },
+    {
+      "operator": "spherical_harmonics",
+      "dtype": "float32",
+      "size": 4,
+      "seed": 0,
+      "metadata": {
+        "operator": "spherical_harmonics",
+        "size": 4,
+        "seed": 0,
+        "dtype": "float32",
+        "device": "cuda:0",
+        "irreps": "16x0e + 16x1o + 16x2e",
+        "implementation": "cuequivariance_torch",
+        "method": "uniform_1d",
+        "package_path": "/home/malixian/workspace/four-ops-20261116/native-wheel/cuequivariance_torch/__init__.py",
+        "reference": "cuEquivariance CPU PyTorch naive; not independent e3nn"
+      },
+      "inputs": [
+        {
+          "shape": [
+            4,
+            3
+          ],
+          "dtype": "torch.float32"
+        }
+      ],
+      "output_shape": [
+        4,
+        16
+      ],
+      "max_abs_error": 9.5367431640625e-07,
+      "status": "pass"
+    },
+    {
+      "operator": "symmetric_contraction",
+      "dtype": "float32",
+      "size": 4,
+      "seed": 0,
+      "metadata": {
+        "operator": "symmetric_contraction",
+        "size": 4,
+        "seed": 0,
+        "dtype": "float32",
+        "device": "cuda:0",
+        "irreps": "16x0e + 16x1o + 16x2e",
+        "implementation": "cuequivariance_torch",
+        "method": "uniform_1d",
+        "package_path": "/home/malixian/workspace/four-ops-20261116/native-wheel/cuequivariance_torch/__init__.py",
+        "reference": "cuEquivariance CPU PyTorch naive; not independent e3nn"
+      },
+      "inputs": [
+        {
+          "shape": [
+            4,
+            144
+          ],
+          "dtype": "torch.float32"
+        },
+        {
+          "shape": [
+            4
+          ],
+          "dtype": "torch.int32"
+        }
+      ],
+      "output_shape": [
+        4,
+        144
+      ],
+      "max_abs_error": 9.5367431640625e-06,
+      "status": "pass"
+    },
+    {
+      "operator": "batchnorm",
+      "dtype": "float64",
+      "size": 4,
+      "seed": 0,
+      "metadata": {
+        "operator": "batchnorm",
+        "size": 4,
+        "seed": 0,
+        "dtype": "float64",
+        "device": "cuda:0",
+        "irreps": "16x0e + 16x1o + 16x2e",
+        "implementation": "cuequivariance_torch",
+        "method": "native",
+        "package_path": "/home/malixian/workspace/four-ops-20261116/native-wheel/cuequivariance_torch/__init__.py",
+        "reference": "cuEquivariance CPU PyTorch naive; not independent e3nn"
+      },
+      "inputs": [
+        {
+          "shape": [
+            4,
+            144
+          ],
+          "dtype": "torch.float64"
+        }
+      ],
+      "output_shape": [
+        4,
+        144
+      ],
+      "max_abs_error": 8.881784197001252e-16,
+      "status": "pass"
+    },
+    {
+      "operator": "cwtp",
+      "dtype": "float64",
+      "size": 4,
+      "seed": 0,
+      "metadata": {
+        "operator": "cwtp",
+        "size": 4,
+        "seed": 0,
+        "dtype": "float64",
+        "device": "cuda:0",
+        "irreps": "16x0e + 16x1o + 16x2e",
+        "implementation": "cuequivariance_torch",
+        "method": "fused_tp",
+        "package_path": "/home/malixian/workspace/four-ops-20261116/native-wheel/cuequivariance_torch/__init__.py",
+        "reference": "cuEquivariance CPU PyTorch naive; not independent e3nn"
+      },
+      "inputs": [
+        {
+          "shape": [
+            4,
+            144
+          ],
+          "dtype": "torch.float64"
+        },
+        {
+          "shape": [
+            4,
+            144
+          ],
+          "dtype": "torch.float64"
+        }
+      ],
+      "output_shape": [
+        4,
+        20736
+      ],
+      "max_abs_error": 5.329070518200751e-15,
+      "status": "pass"
+    },
+    {
+      "operator": "fctp",
+      "dtype": "float64",
+      "size": 4,
+      "seed": 0,
+      "metadata": {
+        "operator": "fctp",
+        "size": 4,
+        "seed": 0,
+        "dtype": "float64",
+        "device": "cuda:0",
+        "irreps": "16x0e + 16x1o + 16x2e",
+        "implementation": "cuequivariance_torch",
+        "method": "fused_tp",
+        "package_path": "/home/malixian/workspace/four-ops-20261116/native-wheel/cuequivariance_torch/__init__.py",
+        "reference": "cuEquivariance CPU PyTorch naive; not independent e3nn"
+      },
+      "inputs": [
+        {
+          "shape": [
+            4,
+            144
+          ],
+          "dtype": "torch.float64"
+        },
+        {
+          "shape": [
+            4,
+            144
+          ],
+          "dtype": "torch.float64"
+        }
+      ],
+      "output_shape": [
+        4,
+        144
+      ],
+      "max_abs_error": 1.5543122344752192e-15,
+      "status": "pass"
+    },
+    {
+      "operator": "inversion",
+      "dtype": "float64",
+      "size": 4,
+      "seed": 0,
+      "metadata": {
+        "operator": "inversion",
+        "size": 4,
+        "seed": 0,
+        "dtype": "float64",
+        "device": "cuda:0",
+        "irreps": "16x0e + 16x1o + 16x2e",
+        "implementation": "cuequivariance_torch",
+        "method": "uniform_1d",
+        "package_path": "/home/malixian/workspace/four-ops-20261116/native-wheel/cuequivariance_torch/__init__.py",
+        "reference": "cuEquivariance CPU PyTorch naive; not independent e3nn"
+      },
+      "inputs": [
+        {
+          "shape": [
+            4,
+            144
+          ],
+          "dtype": "torch.float64"
+        }
+      ],
+      "output_shape": [
+        4,
+        144
+      ],
+      "max_abs_error": 0.0,
+      "status": "pass"
+    },
+    {
+      "operator": "linear",
+      "dtype": "float64",
+      "size": 4,
+      "seed": 0,
+      "metadata": {
+        "operator": "linear",
+        "size": 4,
+        "seed": 0,
+        "dtype": "float64",
+        "device": "cuda:0",
+        "irreps": "16x0e + 16x1o + 16x2e",
+        "implementation": "cuequivariance_torch",
+        "method": "fused_tp",
+        "package_path": "/home/malixian/workspace/four-ops-20261116/native-wheel/cuequivariance_torch/__init__.py",
+        "reference": "cuEquivariance CPU PyTorch naive; not independent e3nn"
+      },
+      "inputs": [
+        {
+          "shape": [
+            4,
+            144
+          ],
+          "dtype": "torch.float64"
+        }
+      ],
+      "output_shape": [
+        4,
+        144
+      ],
+      "max_abs_error": 8.881784197001252e-16,
+      "status": "pass"
+    },
+    {
+      "operator": "rotation",
+      "dtype": "float64",
+      "size": 4,
+      "seed": 0,
+      "metadata": {
+        "operator": "rotation",
+        "size": 4,
+        "seed": 0,
+        "dtype": "float64",
+        "device": "cuda:0",
+        "irreps": "16x0e + 16x1o + 16x2e",
+        "implementation": "cuequivariance_torch",
+        "method": "uniform_1d",
+        "package_path": "/home/malixian/workspace/four-ops-20261116/native-wheel/cuequivariance_torch/__init__.py",
+        "reference": "cuEquivariance CPU PyTorch naive; not independent e3nn"
+      },
+      "inputs": [
+        {
+          "shape": [
+            4
+          ],
+          "dtype": "torch.float64"
+        },
+        {
+          "shape": [
+            4
+          ],
+          "dtype": "torch.float64"
+        },
+        {
+          "shape": [
+            4
+          ],
+          "dtype": "torch.float64"
+        },
+        {
+          "shape": [
+            4,
+            144
+          ],
+          "dtype": "torch.float64"
+        }
+      ],
+      "output_shape": [
+        4,
+        144
+      ],
+      "max_abs_error": 6.661338147750939e-16,
+      "status": "pass"
+    },
+    {
+      "operator": "spherical_harmonics",
+      "dtype": "float64",
+      "size": 4,
+      "seed": 0,
+      "metadata": {
+        "operator": "spherical_harmonics",
+        "size": 4,
+        "seed": 0,
+        "dtype": "float64",
+        "device": "cuda:0",
+        "irreps": "16x0e + 16x1o + 16x2e",
+        "implementation": "cuequivariance_torch",
+        "method": "uniform_1d",
+        "package_path": "/home/malixian/workspace/four-ops-20261116/native-wheel/cuequivariance_torch/__init__.py",
+        "reference": "cuEquivariance CPU PyTorch naive; not independent e3nn"
+      },
+      "inputs": [
+        {
+          "shape": [
+            4,
+            3
+          ],
+          "dtype": "torch.float64"
+        }
+      ],
+      "output_shape": [
+        4,
+        16
+      ],
+      "max_abs_error": 4.440892098500626e-16,
+      "status": "pass"
+    },
+    {
+      "operator": "symmetric_contraction",
+      "dtype": "float64",
+      "size": 4,
+      "seed": 0,
+      "metadata": {
+        "operator": "symmetric_contraction",
+        "size": 4,
+        "seed": 0,
+        "dtype": "float64",
+        "device": "cuda:0",
+        "irreps": "16x0e + 16x1o + 16x2e",
+        "implementation": "cuequivariance_torch",
+        "method": "uniform_1d",
+        "package_path": "/home/malixian/workspace/four-ops-20261116/native-wheel/cuequivariance_torch/__init__.py",
+        "reference": "cuEquivariance CPU PyTorch naive; not independent e3nn"
+      },
+      "inputs": [
+        {
+          "shape": [
+            4,
+            144
+          ],
+          "dtype": "torch.float64"
+        },
+        {
+          "shape": [
+            4
+          ],
+          "dtype": "torch.int32"
+        }
+      ],
+      "output_shape": [
+        4,
+        144
+      ],
+      "max_abs_error": 1.2434497875801753e-14,
+      "status": "pass"
+    }
+  ],
+  "derivative_rejection": true
+}

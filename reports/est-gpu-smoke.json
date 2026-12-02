@@ -1,0 +1,1310 @@
+[
+  {
+    "timing": "synchronized host latency; setup, reference and snapshots excluded",
+    "warmup": 3,
+    "repeats": 10,
+    "atol": 1e-06,
+    "rtol": 1e-06,
+    "setup_ms": 1957.3344680247828,
+    "metadata": {
+      "backend": "cuest",
+      "operator": "overlap",
+      "size": 1,
+      "nao": 7,
+      "basis": "sto-3g",
+      "dtype": "float64",
+      "device": "cuda:0",
+      "density_fitting": "weigend",
+      "jk_energy_weights": {
+        "j": 0.5,
+        "k": -0.25
+      },
+      "property_origin_bohr": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "multipole_orders": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    "validation": {
+      "passed": true,
+      "outputs": {
+        "overlap": {
+          "shape": [
+            7,
+            7
+          ],
+          "reference_shape": [
+            7,
+            7
+          ],
+          "finite": true,
+          "passed": true,
+          "max_abs_error": 2.220446049250313e-16
+        }
+      }
+    },
+    "final_validation": {
+      "passed": true,
+      "outputs": {
+        "overlap": {
+          "shape": [
+            7,
+            7
+          ],
+          "reference_shape": [
+            7,
+            7
+          ],
+          "finite": true,
+          "passed": true,
+          "max_abs_error": 2.220446049250313e-16
+        }
+      }
+    },
+    "samples_ms": [
+      0.3215809119865298,
+      0.34123100340366364,
+      0.32548897434026003,
+      0.3222520463168621,
+      0.3069089725613594,
+      0.29769795946776867,
+      0.315879937261343,
+      0.3056389978155494,
+      0.29360095504671335,
+      0.2927569439634681
+    ],
+    "median_ms": 0.3113944549113512,
+    "min_ms": 0.2927569439634681,
+    "max_ms": 0.34123100340366364,
+    "status": "passed",
+    "id": "est.overlap",
+    "config": {
+      "suite": "est",
+      "size": 1,
+      "seed": 2026,
+      "dtype": "float64",
+      "device": "cuda:0",
+      "warmup": 3,
+      "repeats": 10,
+      "atol": 1e-06,
+      "rtol": 1e-06,
+      "timeout": 300,
+      "basis": "sto-3g"
+    },
+    "environment": {
+      "chembench": "0.1.0",
+      "python": "3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:21:38) [GCC 14.3.0]",
+      "platform": "Linux-5.15.0-156-generic-x86_64-with-glibc2.35",
+      "packages": {
+        "numpy": "2.5.5",
+        "cupy-cuda12x": "14.2.0",
+        "pyscf": "2.15.1"
+      },
+      "source_sha256": {
+        "__init__.py": "38a8934c4645ab20058cac98b0aaf24d1059b677527eabcdcab6ef86fdf0aee9",
+        "__main__.py": "e499a7e0c10af90159f93b82e3ecf792ecb768f1a008634945e79ca71b301e69",
+        "adapters/__init__.py": "1f49525df2154d048990dbcdaa54c7dc0d129e2c7927bfe6753e4398d11aac3a",
+        "adapters/equivariance.py": "8d31e6387a9bedc4ad180c8f0134b73c84796d47bd5caf2395b1d865d38777a8",
+        "adapters/est.py": "031a838a252b134c13548766e2ee395a7f3d6dc230bbbef6d26ca83f63dffd3c",
+        "adapters/potential.py": "dbe8643819560fc31005dade210c226afe222fb1267cd8cb9e09b5f452605825",
+        "application.py": "6b6accda6b024ed4c6404b1d8f35a60a73f970a14c0cf5285f5260e59859759e",
+        "catalog.py": "17f61c64924c2211798a7e41e6a4ff793ca8e69dad8281ec0813ec6b8d71d7aa",
+        "runner.py": "049093f68c7e4271f915846333dd74026df1d6d6c6a5235aee465d3487753083",
+        "worker.py": "42ef8f6091b1bf9875b6730afda0b383a5a0599d7b263c4cce8982a107ed27e2"
+      },
+      "cuda_visible_devices": "3",
+      "gpu_inventory": [
+        "0, NVIDIA H100 80GB HBM3, GPU-13222c8f-3c05-b93a-e9d6-1192c18a00ce, 570.211.01, 81559 MiB",
+        "1, NVIDIA H100 80GB HBM3, GPU-e7d1b5bc-5939-b204-406e-a57dd38b7341, 570.211.01, 81559 MiB",
+        "2, NVIDIA H100 80GB HBM3, GPU-3a6d868b-775e-3236-988f-2772678876f2, 570.211.01, 81559 MiB",
+        "3, NVIDIA H100 80GB HBM3, GPU-af44a7bc-24c0-45be-df6e-03f4c445c78d, 570.211.01, 81559 MiB",
+        "4, NVIDIA H100 80GB HBM3, GPU-e707ab0b-2342-526f-0993-e9e3af19dc14, 570.211.01, 81559 MiB",
+        "5, NVIDIA H100 80GB HBM3, GPU-5701253b-7aa2-4bb7-3b69-15e0e7e72186, 570.211.01, 81559 MiB",
+        "6, NVIDIA H100 80GB HBM3, GPU-2f01b286-0763-0b04-2983-bf4671be485b, 570.211.01, 81559 MiB",
+        "7, NVIDIA H100 80GB HBM3, GPU-f070b1c1-83b3-cc1e-3962-136b69446838, 570.211.01, 81559 MiB"
+      ]
+    },
+    "timestamp_utc": "2026-12-02T08:27:10.929458+00:00"
+  },
+  {
+    "timing": "synchronized host latency; setup, reference and snapshots excluded",
+    "warmup": 3,
+    "repeats": 10,
+    "atol": 1e-06,
+    "rtol": 1e-06,
+    "setup_ms": 1086.244337959215,
+    "metadata": {
+      "backend": "cuest",
+      "operator": "kinetic",
+      "size": 1,
+      "nao": 7,
+      "basis": "sto-3g",
+      "dtype": "float64",
+      "device": "cuda:0",
+      "density_fitting": "weigend",
+      "jk_energy_weights": {
+        "j": 0.5,
+        "k": -0.25
+      },
+      "property_origin_bohr": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "multipole_orders": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    "validation": {
+      "passed": true,
+      "outputs": {
+        "kinetic": {
+          "shape": [
+            7,
+            7
+          ],
+          "reference_shape": [
+            7,
+            7
+          ],
+          "finite": true,
+          "passed": true,
+          "max_abs_error": 1.0658141036401503e-14
+        }
+      }
+    },
+    "final_validation": {
+      "passed": true,
+      "outputs": {
+        "kinetic": {
+          "shape": [
+            7,
+            7
+          ],
+          "reference_shape": [
+            7,
+            7
+          ],
+          "finite": true,
+          "passed": true,
+          "max_abs_error": 1.0658141036401503e-14
+        }
+      }
+    },
+    "samples_ms": [
+      0.29231293592602015,
+      0.29304996132850647,
+      0.30385307036340237,
+      0.27849304024130106,
+      0.27602899353951216,
+      0.2736930036917329,
+      0.28019503224641085,
+      0.2863469999283552,
+      0.27139601297676563,
+      0.2676739823073149
+    ],
+    "median_ms": 0.27934403624385595,
+    "min_ms": 0.2676739823073149,
+    "max_ms": 0.30385307036340237,
+    "status": "passed",
+    "id": "est.kinetic",
+    "config": {
+      "suite": "est",
+      "size": 1,
+      "seed": 2026,
+      "dtype": "float64",
+      "device": "cuda:0",
+      "warmup": 3,
+      "repeats": 10,
+      "atol": 1e-06,
+      "rtol": 1e-06,
+      "timeout": 300,
+      "basis": "sto-3g"
+    },
+    "environment": {
+      "chembench": "0.1.0",
+      "python": "3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:21:38) [GCC 14.3.0]",
+      "platform": "Linux-5.15.0-156-generic-x86_64-with-glibc2.35",
+      "packages": {
+        "numpy": "2.5.5",
+        "cupy-cuda12x": "14.2.0",
+        "pyscf": "2.15.1"
+      },
+      "source_sha256": {
+        "__init__.py": "38a8934c4645ab20058cac98b0aaf24d1059b677527eabcdcab6ef86fdf0aee9",
+        "__main__.py": "e499a7e0c10af90159f93b82e3ecf792ecb768f1a008634945e79ca71b301e69",
+        "adapters/__init__.py": "1f49525df2154d048990dbcdaa54c7dc0d129e2c7927bfe6753e4398d11aac3a",
+        "adapters/equivariance.py": "8d31e6387a9bedc4ad180c8f0134b73c84796d47bd5caf2395b1d865d38777a8",
+        "adapters/est.py": "031a838a252b134c13548766e2ee395a7f3d6dc230bbbef6d26ca83f63dffd3c",
+        "adapters/potential.py": "dbe8643819560fc31005dade210c226afe222fb1267cd8cb9e09b5f452605825",
+        "application.py": "6b6accda6b024ed4c6404b1d8f35a60a73f970a14c0cf5285f5260e59859759e",
+        "catalog.py": "17f61c64924c2211798a7e41e6a4ff793ca8e69dad8281ec0813ec6b8d71d7aa",
+        "runner.py": "049093f68c7e4271f915846333dd74026df1d6d6c6a5235aee465d3487753083",
+        "worker.py": "42ef8f6091b1bf9875b6730afda0b383a5a0599d7b263c4cce8982a107ed27e2"
+      },
+      "cuda_visible_devices": "3",
+      "gpu_inventory": [
+        "0, NVIDIA H100 80GB HBM3, GPU-13222c8f-3c05-b93a-e9d6-1192c18a00ce, 570.211.01, 81559 MiB",
+        "1, NVIDIA H100 80GB HBM3, GPU-e7d1b5bc-5939-b204-406e-a57dd38b7341, 570.211.01, 81559 MiB",
+        "2, NVIDIA H100 80GB HBM3, GPU-3a6d868b-775e-3236-988f-2772678876f2, 570.211.01, 81559 MiB",
+        "3, NVIDIA H100 80GB HBM3, GPU-af44a7bc-24c0-45be-df6e-03f4c445c78d, 570.211.01, 81559 MiB",
+        "4, NVIDIA H100 80GB HBM3, GPU-e707ab0b-2342-526f-0993-e9e3af19dc14, 570.211.01, 81559 MiB",
+        "5, NVIDIA H100 80GB HBM3, GPU-5701253b-7aa2-4bb7-3b69-15e0e7e72186, 570.211.01, 81559 MiB",
+        "6, NVIDIA H100 80GB HBM3, GPU-2f01b286-0763-0b04-2983-bf4671be485b, 570.211.01, 81559 MiB",
+        "7, NVIDIA H100 80GB HBM3, GPU-f070b1c1-83b3-cc1e-3962-136b69446838, 570.211.01, 81559 MiB"
+      ]
+    },
+    "timestamp_utc": "2026-12-02T08:27:12.442662+00:00"
+  },
+  {
+    "timing": "synchronized host latency; setup, reference and snapshots excluded",
+    "warmup": 3,
+    "repeats": 10,
+    "atol": 1e-06,
+    "rtol": 1e-06,
+    "setup_ms": 2532.797238905914,
+    "metadata": {
+      "backend": "cuest",
+      "operator": "potential",
+      "size": 1,
+      "nao": 7,
+      "basis": "sto-3g",
+      "dtype": "float64",
+      "device": "cuda:0",
+      "density_fitting": "weigend",
+      "jk_energy_weights": {
+        "j": 0.5,
+        "k": -0.25
+      },
+      "property_origin_bohr": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "multipole_orders": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    "validation": {
+      "passed": true,
+      "outputs": {
+        "potential": {
+          "shape": [
+            7,
+            7
+          ],
+          "reference_shape": [
+            7,
+            7
+          ],
+          "finite": true,
+          "passed": true,
+          "max_abs_error": 4.618527782440651e-14
+        }
+      }
+    },
+    "final_validation": {
+      "passed": true,
+      "outputs": {
+        "potential": {
+          "shape": [
+            7,
+            7
+          ],
+          "reference_shape": [
+            7,
+            7
+          ],
+          "finite": true,
+          "passed": true,
+          "max_abs_error": 4.618527782440651e-14
+        }
+      }
+    },
+    "samples_ms": [
+      0.6881130393594503,
+      0.6894780090078712,
+      0.7219120161607862,
+      0.6975219585001469,
+      0.6773560307919979,
+      0.66102494020015,
+      0.6880089640617371,
+      0.6905089830979705,
+      0.6756880320608616,
+      0.6732559995725751
+    ],
+    "median_ms": 0.6880610017105937,
+    "min_ms": 0.66102494020015,
+    "max_ms": 0.7219120161607862,
+    "status": "passed",
+    "id": "est.potential",
+    "config": {
+      "suite": "est",
+      "size": 1,
+      "seed": 2026,
+      "dtype": "float64",
+      "device": "cuda:0",
+      "warmup": 3,
+      "repeats": 10,
+      "atol": 1e-06,
+      "rtol": 1e-06,
+      "timeout": 300,
+      "basis": "sto-3g"
+    },
+    "environment": {
+      "chembench": "0.1.0",
+      "python": "3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:21:38) [GCC 14.3.0]",
+      "platform": "Linux-5.15.0-156-generic-x86_64-with-glibc2.35",
+      "packages": {
+        "numpy": "2.5.5",
+        "cupy-cuda12x": "14.2.0",
+        "pyscf": "2.15.1"
+      },
+      "source_sha256": {
+        "__init__.py": "38a8934c4645ab20058cac98b0aaf24d1059b677527eabcdcab6ef86fdf0aee9",
+        "__main__.py": "e499a7e0c10af90159f93b82e3ecf792ecb768f1a008634945e79ca71b301e69",
+        "adapters/__init__.py": "1f49525df2154d048990dbcdaa54c7dc0d129e2c7927bfe6753e4398d11aac3a",
+        "adapters/equivariance.py": "8d31e6387a9bedc4ad180c8f0134b73c84796d47bd5caf2395b1d865d38777a8",
+        "adapters/est.py": "031a838a252b134c13548766e2ee395a7f3d6dc230bbbef6d26ca83f63dffd3c",
+        "adapters/potential.py": "dbe8643819560fc31005dade210c226afe222fb1267cd8cb9e09b5f452605825",
+        "application.py": "6b6accda6b024ed4c6404b1d8f35a60a73f970a14c0cf5285f5260e59859759e",
+        "catalog.py": "17f61c64924c2211798a7e41e6a4ff793ca8e69dad8281ec0813ec6b8d71d7aa",
+        "runner.py": "049093f68c7e4271f915846333dd74026df1d6d6c6a5235aee465d3487753083",
+        "worker.py": "42ef8f6091b1bf9875b6730afda0b383a5a0599d7b263c4cce8982a107ed27e2"
+      },
+      "cuda_visible_devices": "3",
+      "gpu_inventory": [
+        "0, NVIDIA H100 80GB HBM3, GPU-13222c8f-3c05-b93a-e9d6-1192c18a00ce, 570.211.01, 81559 MiB",
+        "1, NVIDIA H100 80GB HBM3, GPU-e7d1b5bc-5939-b204-406e-a57dd38b7341, 570.211.01, 81559 MiB",
+        "2, NVIDIA H100 80GB HBM3, GPU-3a6d868b-775e-3236-988f-2772678876f2, 570.211.01, 81559 MiB",
+        "3, NVIDIA H100 80GB HBM3, GPU-af44a7bc-24c0-45be-df6e-03f4c445c78d, 570.211.01, 81559 MiB",
+        "4, NVIDIA H100 80GB HBM3, GPU-e707ab0b-2342-526f-0993-e9e3af19dc14, 570.211.01, 81559 MiB",
+        "5, NVIDIA H100 80GB HBM3, GPU-5701253b-7aa2-4bb7-3b69-15e0e7e72186, 570.211.01, 81559 MiB",
+        "6, NVIDIA H100 80GB HBM3, GPU-2f01b286-0763-0b04-2983-bf4671be485b, 570.211.01, 81559 MiB",
+        "7, NVIDIA H100 80GB HBM3, GPU-f070b1c1-83b3-cc1e-3962-136b69446838, 570.211.01, 81559 MiB"
+      ]
+    },
+    "timestamp_utc": "2026-12-02T08:27:15.939939+00:00"
+  },
+  {
+    "timing": "synchronized host latency; setup, reference and snapshots excluded",
+    "warmup": 3,
+    "repeats": 10,
+    "atol": 1e-06,
+    "rtol": 1e-06,
+    "setup_ms": 3045.5219940049574,
+    "metadata": {
+      "backend": "cuest",
+      "operator": "multipole",
+      "size": 1,
+      "nao": 7,
+      "basis": "sto-3g",
+      "dtype": "float64",
+      "device": "cuda:0",
+      "density_fitting": "weigend",
+      "jk_energy_weights": {
+        "j": 0.5,
+        "k": -0.25
+      },
+      "property_origin_bohr": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "multipole_orders": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    "validation": {
+      "passed": true,
+      "outputs": {
+        "multipole": {
+          "shape": [
+            3,
+            7,
+            7
+          ],
+          "reference_shape": [
+            3,
+            7,
+            7
+          ],
+          "finite": true,
+          "passed": true,
+          "max_abs_error": 2.220446049250313e-16
+        }
+      }
+    },
+    "final_validation": {
+      "passed": true,
+      "outputs": {
+        "multipole": {
+          "shape": [
+            3,
+            7,
+            7
+          ],
+          "reference_shape": [
+            3,
+            7,
+            7
+          ],
+          "finite": true,
+          "passed": true,
+          "max_abs_error": 2.220446049250313e-16
+        }
+      }
+    },
+    "samples_ms": [
+      1.0005340445786715,
+      1.0149829322472215,
+      1.043539959937334,
+      0.989916967228055,
+      0.9871969232335687,
+      0.9709140285849571,
+      0.9688410209491849,
+      0.96077099442482,
+      0.9629179257899523,
+      0.9647950064390898
+    ],
+    "median_ms": 0.9790554759092629,
+    "min_ms": 0.96077099442482,
+    "max_ms": 1.043539959937334,
+    "status": "passed",
+    "id": "est.multipole",
+    "config": {
+      "suite": "est",
+      "size": 1,
+      "seed": 2026,
+      "dtype": "float64",
+      "device": "cuda:0",
+      "warmup": 3,
+      "repeats": 10,
+      "atol": 1e-06,
+      "rtol": 1e-06,
+      "timeout": 300,
+      "basis": "sto-3g"
+    },
+    "environment": {
+      "chembench": "0.1.0",
+      "python": "3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:21:38) [GCC 14.3.0]",
+      "platform": "Linux-5.15.0-156-generic-x86_64-with-glibc2.35",
+      "packages": {
+        "numpy": "2.5.5",
+        "cupy-cuda12x": "14.2.0",
+        "pyscf": "2.15.1"
+      },
+      "source_sha256": {
+        "__init__.py": "38a8934c4645ab20058cac98b0aaf24d1059b677527eabcdcab6ef86fdf0aee9",
+        "__main__.py": "e499a7e0c10af90159f93b82e3ecf792ecb768f1a008634945e79ca71b301e69",
+        "adapters/__init__.py": "1f49525df2154d048990dbcdaa54c7dc0d129e2c7927bfe6753e4398d11aac3a",
+        "adapters/equivariance.py": "8d31e6387a9bedc4ad180c8f0134b73c84796d47bd5caf2395b1d865d38777a8",
+        "adapters/est.py": "031a838a252b134c13548766e2ee395a7f3d6dc230bbbef6d26ca83f63dffd3c",
+        "adapters/potential.py": "dbe8643819560fc31005dade210c226afe222fb1267cd8cb9e09b5f452605825",
+        "application.py": "6b6accda6b024ed4c6404b1d8f35a60a73f970a14c0cf5285f5260e59859759e",
+        "catalog.py": "17f61c64924c2211798a7e41e6a4ff793ca8e69dad8281ec0813ec6b8d71d7aa",
+        "runner.py": "049093f68c7e4271f915846333dd74026df1d6d6c6a5235aee465d3487753083",
+        "worker.py": "42ef8f6091b1bf9875b6730afda0b383a5a0599d7b263c4cce8982a107ed27e2"
+      },
+      "cuda_visible_devices": "3",
+      "gpu_inventory": [
+        "0, NVIDIA H100 80GB HBM3, GPU-13222c8f-3c05-b93a-e9d6-1192c18a00ce, 570.211.01, 81559 MiB",
+        "1, NVIDIA H100 80GB HBM3, GPU-e7d1b5bc-5939-b204-406e-a57dd38b7341, 570.211.01, 81559 MiB",
+        "2, NVIDIA H100 80GB HBM3, GPU-3a6d868b-775e-3236-988f-2772678876f2, 570.211.01, 81559 MiB",
+        "3, NVIDIA H100 80GB HBM3, GPU-af44a7bc-24c0-45be-df6e-03f4c445c78d, 570.211.01, 81559 MiB",
+        "4, NVIDIA H100 80GB HBM3, GPU-e707ab0b-2342-526f-0993-e9e3af19dc14, 570.211.01, 81559 MiB",
+        "5, NVIDIA H100 80GB HBM3, GPU-5701253b-7aa2-4bb7-3b69-15e0e7e72186, 570.211.01, 81559 MiB",
+        "6, NVIDIA H100 80GB HBM3, GPU-2f01b286-0763-0b04-2983-bf4671be485b, 570.211.01, 81559 MiB",
+        "7, NVIDIA H100 80GB HBM3, GPU-f070b1c1-83b3-cc1e-3962-136b69446838, 570.211.01, 81559 MiB"
+      ]
+    },
+    "timestamp_utc": "2026-12-02T08:27:19.814322+00:00"
+  },
+  {
+    "timing": "synchronized host latency; setup, reference and snapshots excluded",
+    "warmup": 3,
+    "repeats": 10,
+    "atol": 1e-06,
+    "rtol": 1e-06,
+    "setup_ms": 1239.2868869937956,
+    "metadata": {
+      "backend": "cuest",
+      "operator": "angular_momentum",
+      "size": 1,
+      "nao": 7,
+      "basis": "sto-3g",
+      "dtype": "float64",
+      "device": "cuda:0",
+      "density_fitting": "weigend",
+      "jk_energy_weights": {
+        "j": 0.5,
+        "k": -0.25
+      },
+      "property_origin_bohr": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "multipole_orders": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    "validation": {
+      "passed": true,
+      "outputs": {
+        "angular_momentum": {
+          "shape": [
+            3,
+            7,
+            7
+          ],
+          "reference_shape": [
+            3,
+            7,
+            7
+          ],
+          "finite": true,
+          "passed": true,
+          "max_abs_error": 4.440892098500626e-16
+        }
+      }
+    },
+    "final_validation": {
+      "passed": true,
+      "outputs": {
+        "angular_momentum": {
+          "shape": [
+            3,
+            7,
+            7
+          ],
+          "reference_shape": [
+            3,
+            7,
+            7
+          ],
+          "finite": true,
+          "passed": true,
+          "max_abs_error": 4.440892098500626e-16
+        }
+      }
+    },
+    "samples_ms": [
+      0.9647989645600319,
+      0.9788530878722668,
+      0.974001013673842,
+      1.0008580284193158,
+      0.9623629739508033,
+      0.943367020227015,
+      0.9254990145564079,
+      0.9709990117698908,
+      0.9466779883950949,
+      0.9560449980199337
+    ],
+    "median_ms": 0.9635809692554176,
+    "min_ms": 0.9254990145564079,
+    "max_ms": 1.0008580284193158,
+    "status": "passed",
+    "id": "est.angular_momentum",
+    "config": {
+      "suite": "est",
+      "size": 1,
+      "seed": 2026,
+      "dtype": "float64",
+      "device": "cuda:0",
+      "warmup": 3,
+      "repeats": 10,
+      "atol": 1e-06,
+      "rtol": 1e-06,
+      "timeout": 300,
+      "basis": "sto-3g"
+    },
+    "environment": {
+      "chembench": "0.1.0",
+      "python": "3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:21:38) [GCC 14.3.0]",
+      "platform": "Linux-5.15.0-156-generic-x86_64-with-glibc2.35",
+      "packages": {
+        "numpy": "2.5.5",
+        "cupy-cuda12x": "14.2.0",
+        "pyscf": "2.15.1"
+      },
+      "source_sha256": {
+        "__init__.py": "38a8934c4645ab20058cac98b0aaf24d1059b677527eabcdcab6ef86fdf0aee9",
+        "__main__.py": "e499a7e0c10af90159f93b82e3ecf792ecb768f1a008634945e79ca71b301e69",
+        "adapters/__init__.py": "1f49525df2154d048990dbcdaa54c7dc0d129e2c7927bfe6753e4398d11aac3a",
+        "adapters/equivariance.py": "8d31e6387a9bedc4ad180c8f0134b73c84796d47bd5caf2395b1d865d38777a8",
+        "adapters/est.py": "031a838a252b134c13548766e2ee395a7f3d6dc230bbbef6d26ca83f63dffd3c",
+        "adapters/potential.py": "dbe8643819560fc31005dade210c226afe222fb1267cd8cb9e09b5f452605825",
+        "application.py": "6b6accda6b024ed4c6404b1d8f35a60a73f970a14c0cf5285f5260e59859759e",
+        "catalog.py": "17f61c64924c2211798a7e41e6a4ff793ca8e69dad8281ec0813ec6b8d71d7aa",
+        "runner.py": "049093f68c7e4271f915846333dd74026df1d6d6c6a5235aee465d3487753083",
+        "worker.py": "42ef8f6091b1bf9875b6730afda0b383a5a0599d7b263c4cce8982a107ed27e2"
+      },
+      "cuda_visible_devices": "3",
+      "gpu_inventory": [
+        "0, NVIDIA H100 80GB HBM3, GPU-13222c8f-3c05-b93a-e9d6-1192c18a00ce, 570.211.01, 81559 MiB",
+        "1, NVIDIA H100 80GB HBM3, GPU-e7d1b5bc-5939-b204-406e-a57dd38b7341, 570.211.01, 81559 MiB",
+        "2, NVIDIA H100 80GB HBM3, GPU-3a6d868b-775e-3236-988f-2772678876f2, 570.211.01, 81559 MiB",
+        "3, NVIDIA H100 80GB HBM3, GPU-af44a7bc-24c0-45be-df6e-03f4c445c78d, 570.211.01, 81559 MiB",
+        "4, NVIDIA H100 80GB HBM3, GPU-e707ab0b-2342-526f-0993-e9e3af19dc14, 570.211.01, 81559 MiB",
+        "5, NVIDIA H100 80GB HBM3, GPU-5701253b-7aa2-4bb7-3b69-15e0e7e72186, 570.211.01, 81559 MiB",
+        "6, NVIDIA H100 80GB HBM3, GPU-2f01b286-0763-0b04-2983-bf4671be485b, 570.211.01, 81559 MiB",
+        "7, NVIDIA H100 80GB HBM3, GPU-f070b1c1-83b3-cc1e-3962-136b69446838, 570.211.01, 81559 MiB"
+      ]
+    },
+    "timestamp_utc": "2026-12-02T08:27:21.448949+00:00"
+  },
+  {
+    "timing": "synchronized host latency; setup, reference and snapshots excluded",
+    "warmup": 3,
+    "repeats": 10,
+    "atol": 1e-06,
+    "rtol": 1e-06,
+    "setup_ms": 1396.8826429918408,
+    "metadata": {
+      "backend": "cuest",
+      "operator": "nabla",
+      "size": 1,
+      "nao": 7,
+      "basis": "sto-3g",
+      "dtype": "float64",
+      "device": "cuda:0",
+      "density_fitting": "weigend",
+      "jk_energy_weights": {
+        "j": 0.5,
+        "k": -0.25
+      },
+      "property_origin_bohr": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "multipole_orders": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    "validation": {
+      "passed": true,
+      "outputs": {
+        "nabla": {
+          "shape": [
+            3,
+            7,
+            7
+          ],
+          "reference_shape": [
+            3,
+            7,
+            7
+          ],
+          "finite": true,
+          "passed": true,
+          "max_abs_error": 4.440892098500626e-16
+        }
+      }
+    },
+    "final_validation": {
+      "passed": true,
+      "outputs": {
+        "nabla": {
+          "shape": [
+            3,
+            7,
+            7
+          ],
+          "reference_shape": [
+            3,
+            7,
+            7
+          ],
+          "finite": true,
+          "passed": true,
+          "max_abs_error": 4.440892098500626e-16
+        }
+      }
+    },
+    "samples_ms": [
+      0.9905070764943957,
+      0.9816170204430819,
+      0.9489759104326367,
+      0.9419849375262856,
+      0.9316749637946486,
+      0.9587920503690839,
+      0.9619609918445349,
+      0.9713369654491544,
+      0.9299060329794884,
+      0.9208678966388106
+    ],
+    "median_ms": 0.9538839804008603,
+    "min_ms": 0.9208678966388106,
+    "max_ms": 0.9905070764943957,
+    "status": "passed",
+    "id": "est.nabla",
+    "config": {
+      "suite": "est",
+      "size": 1,
+      "seed": 2026,
+      "dtype": "float64",
+      "device": "cuda:0",
+      "warmup": 3,
+      "repeats": 10,
+      "atol": 1e-06,
+      "rtol": 1e-06,
+      "timeout": 300,
+      "basis": "sto-3g"
+    },
+    "environment": {
+      "chembench": "0.1.0",
+      "python": "3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:21:38) [GCC 14.3.0]",
+      "platform": "Linux-5.15.0-156-generic-x86_64-with-glibc2.35",
+      "packages": {
+        "numpy": "2.5.5",
+        "cupy-cuda12x": "14.2.0",
+        "pyscf": "2.15.1"
+      },
+      "source_sha256": {
+        "__init__.py": "38a8934c4645ab20058cac98b0aaf24d1059b677527eabcdcab6ef86fdf0aee9",
+        "__main__.py": "e499a7e0c10af90159f93b82e3ecf792ecb768f1a008634945e79ca71b301e69",
+        "adapters/__init__.py": "1f49525df2154d048990dbcdaa54c7dc0d129e2c7927bfe6753e4398d11aac3a",
+        "adapters/equivariance.py": "8d31e6387a9bedc4ad180c8f0134b73c84796d47bd5caf2395b1d865d38777a8",
+        "adapters/est.py": "031a838a252b134c13548766e2ee395a7f3d6dc230bbbef6d26ca83f63dffd3c",
+        "adapters/potential.py": "dbe8643819560fc31005dade210c226afe222fb1267cd8cb9e09b5f452605825",
+        "application.py": "6b6accda6b024ed4c6404b1d8f35a60a73f970a14c0cf5285f5260e59859759e",
+        "catalog.py": "17f61c64924c2211798a7e41e6a4ff793ca8e69dad8281ec0813ec6b8d71d7aa",
+        "runner.py": "049093f68c7e4271f915846333dd74026df1d6d6c6a5235aee465d3487753083",
+        "worker.py": "42ef8f6091b1bf9875b6730afda0b383a5a0599d7b263c4cce8982a107ed27e2"
+      },
+      "cuda_visible_devices": "3",
+      "gpu_inventory": [
+        "0, NVIDIA H100 80GB HBM3, GPU-13222c8f-3c05-b93a-e9d6-1192c18a00ce, 570.211.01, 81559 MiB",
+        "1, NVIDIA H100 80GB HBM3, GPU-e7d1b5bc-5939-b204-406e-a57dd38b7341, 570.211.01, 81559 MiB",
+        "2, NVIDIA H100 80GB HBM3, GPU-3a6d868b-775e-3236-988f-2772678876f2, 570.211.01, 81559 MiB",
+        "3, NVIDIA H100 80GB HBM3, GPU-af44a7bc-24c0-45be-df6e-03f4c445c78d, 570.211.01, 81559 MiB",
+        "4, NVIDIA H100 80GB HBM3, GPU-e707ab0b-2342-526f-0993-e9e3af19dc14, 570.211.01, 81559 MiB",
+        "5, NVIDIA H100 80GB HBM3, GPU-5701253b-7aa2-4bb7-3b69-15e0e7e72186, 570.211.01, 81559 MiB",
+        "6, NVIDIA H100 80GB HBM3, GPU-2f01b286-0763-0b04-2983-bf4671be485b, 570.211.01, 81559 MiB",
+        "7, NVIDIA H100 80GB HBM3, GPU-f070b1c1-83b3-cc1e-3962-136b69446838, 570.211.01, 81559 MiB"
+      ]
+    },
+    "timestamp_utc": "2026-12-02T08:27:23.277738+00:00"
+  },
+  {
+    "timing": "synchronized host latency; setup, reference and snapshots excluded",
+    "warmup": 3,
+    "repeats": 10,
+    "atol": 1e-06,
+    "rtol": 1e-06,
+    "setup_ms": 1193.7981090741232,
+    "metadata": {
+      "backend": "cuest",
+      "operator": "coulomb",
+      "size": 1,
+      "nao": 7,
+      "basis": "sto-3g",
+      "dtype": "float64",
+      "device": "cuda:0",
+      "density_fitting": "weigend",
+      "jk_energy_weights": {
+        "j": 0.5,
+        "k": -0.25
+      },
+      "property_origin_bohr": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "multipole_orders": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    "validation": {
+      "passed": true,
+      "outputs": {
+        "coulomb": {
+          "shape": [
+            7,
+            7
+          ],
+          "reference_shape": [
+            7,
+            7
+          ],
+          "finite": true,
+          "passed": true,
+          "max_abs_error": 2.842170943040401e-14
+        }
+      }
+    },
+    "final_validation": {
+      "passed": true,
+      "outputs": {
+        "coulomb": {
+          "shape": [
+            7,
+            7
+          ],
+          "reference_shape": [
+            7,
+            7
+          ],
+          "finite": true,
+          "passed": true,
+          "max_abs_error": 2.842170943040401e-14
+        }
+      }
+    },
+    "samples_ms": [
+      0.4386079963296652,
+      0.4157379735261202,
+      0.39721792563796043,
+      0.41400291956961155,
+      0.4364689812064171,
+      0.38811692502349615,
+      0.4051380092278123,
+      0.40795200038701296,
+      0.39097899571061134,
+      0.3975359722971916
+    ],
+    "median_ms": 0.4065450048074126,
+    "min_ms": 0.38811692502349615,
+    "max_ms": 0.4386079963296652,
+    "status": "passed",
+    "id": "est.coulomb",
+    "config": {
+      "suite": "est",
+      "size": 1,
+      "seed": 2026,
+      "dtype": "float64",
+      "device": "cuda:0",
+      "warmup": 3,
+      "repeats": 10,
+      "atol": 1e-06,
+      "rtol": 1e-06,
+      "timeout": 300,
+      "basis": "sto-3g"
+    },
+    "environment": {
+      "chembench": "0.1.0",
+      "python": "3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:21:38) [GCC 14.3.0]",
+      "platform": "Linux-5.15.0-156-generic-x86_64-with-glibc2.35",
+      "packages": {
+        "numpy": "2.5.5",
+        "cupy-cuda12x": "14.2.0",
+        "pyscf": "2.15.1"
+      },
+      "source_sha256": {
+        "__init__.py": "38a8934c4645ab20058cac98b0aaf24d1059b677527eabcdcab6ef86fdf0aee9",
+        "__main__.py": "e499a7e0c10af90159f93b82e3ecf792ecb768f1a008634945e79ca71b301e69",
+        "adapters/__init__.py": "1f49525df2154d048990dbcdaa54c7dc0d129e2c7927bfe6753e4398d11aac3a",
+        "adapters/equivariance.py": "8d31e6387a9bedc4ad180c8f0134b73c84796d47bd5caf2395b1d865d38777a8",
+        "adapters/est.py": "031a838a252b134c13548766e2ee395a7f3d6dc230bbbef6d26ca83f63dffd3c",
+        "adapters/potential.py": "dbe8643819560fc31005dade210c226afe222fb1267cd8cb9e09b5f452605825",
+        "application.py": "6b6accda6b024ed4c6404b1d8f35a60a73f970a14c0cf5285f5260e59859759e",
+        "catalog.py": "17f61c64924c2211798a7e41e6a4ff793ca8e69dad8281ec0813ec6b8d71d7aa",
+        "runner.py": "049093f68c7e4271f915846333dd74026df1d6d6c6a5235aee465d3487753083",
+        "worker.py": "42ef8f6091b1bf9875b6730afda0b383a5a0599d7b263c4cce8982a107ed27e2"
+      },
+      "cuda_visible_devices": "3",
+      "gpu_inventory": [
+        "0, NVIDIA H100 80GB HBM3, GPU-13222c8f-3c05-b93a-e9d6-1192c18a00ce, 570.211.01, 81559 MiB",
+        "1, NVIDIA H100 80GB HBM3, GPU-e7d1b5bc-5939-b204-406e-a57dd38b7341, 570.211.01, 81559 MiB",
+        "2, NVIDIA H100 80GB HBM3, GPU-3a6d868b-775e-3236-988f-2772678876f2, 570.211.01, 81559 MiB",
+        "3, NVIDIA H100 80GB HBM3, GPU-af44a7bc-24c0-45be-df6e-03f4c445c78d, 570.211.01, 81559 MiB",
+        "4, NVIDIA H100 80GB HBM3, GPU-e707ab0b-2342-526f-0993-e9e3af19dc14, 570.211.01, 81559 MiB",
+        "5, NVIDIA H100 80GB HBM3, GPU-5701253b-7aa2-4bb7-3b69-15e0e7e72186, 570.211.01, 81559 MiB",
+        "6, NVIDIA H100 80GB HBM3, GPU-2f01b286-0763-0b04-2983-bf4671be485b, 570.211.01, 81559 MiB",
+        "7, NVIDIA H100 80GB HBM3, GPU-f070b1c1-83b3-cc1e-3962-136b69446838, 570.211.01, 81559 MiB"
+      ]
+    },
+    "timestamp_utc": "2026-12-02T08:27:24.875962+00:00"
+  },
+  {
+    "timing": "synchronized host latency; setup, reference and snapshots excluded",
+    "warmup": 3,
+    "repeats": 10,
+    "atol": 1e-06,
+    "rtol": 1e-06,
+    "setup_ms": 991.2820210447535,
+    "metadata": {
+      "backend": "cuest",
+      "operator": "exchange",
+      "size": 1,
+      "nao": 7,
+      "basis": "sto-3g",
+      "dtype": "float64",
+      "device": "cuda:0",
+      "density_fitting": "weigend",
+      "jk_energy_weights": {
+        "j": 0.5,
+        "k": -0.25
+      },
+      "property_origin_bohr": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "multipole_orders": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    "validation": {
+      "passed": true,
+      "outputs": {
+        "exchange": {
+          "shape": [
+            7,
+            7
+          ],
+          "reference_shape": [
+            7,
+            7
+          ],
+          "finite": true,
+          "passed": true,
+          "max_abs_error": 2.398081733190338e-14
+        }
+      }
+    },
+    "final_validation": {
+      "passed": true,
+      "outputs": {
+        "exchange": {
+          "shape": [
+            7,
+            7
+          ],
+          "reference_shape": [
+            7,
+            7
+          ],
+          "finite": true,
+          "passed": true,
+          "max_abs_error": 2.398081733190338e-14
+        }
+      }
+    },
+    "samples_ms": [
+      1.034874003380537,
+      0.9929969673976302,
+      0.9929820662364364,
+      1.013547065667808,
+      0.9912590030580759,
+      0.9907049825415015,
+      1.0102250380441546,
+      0.9885899489745498,
+      0.9944880148395896,
+      1.0052499128505588
+    ],
+    "median_ms": 0.9937424911186099,
+    "min_ms": 0.9885899489745498,
+    "max_ms": 1.034874003380537,
+    "status": "passed",
+    "id": "est.exchange",
+    "config": {
+      "suite": "est",
+      "size": 1,
+      "seed": 2026,
+      "dtype": "float64",
+      "device": "cuda:0",
+      "warmup": 3,
+      "repeats": 10,
+      "atol": 1e-06,
+      "rtol": 1e-06,
+      "timeout": 300,
+      "basis": "sto-3g"
+    },
+    "environment": {
+      "chembench": "0.1.0",
+      "python": "3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:21:38) [GCC 14.3.0]",
+      "platform": "Linux-5.15.0-156-generic-x86_64-with-glibc2.35",
+      "packages": {
+        "numpy": "2.5.5",
+        "cupy-cuda12x": "14.2.0",
+        "pyscf": "2.15.1"
+      },
+      "source_sha256": {
+        "__init__.py": "38a8934c4645ab20058cac98b0aaf24d1059b677527eabcdcab6ef86fdf0aee9",
+        "__main__.py": "e499a7e0c10af90159f93b82e3ecf792ecb768f1a008634945e79ca71b301e69",
+        "adapters/__init__.py": "1f49525df2154d048990dbcdaa54c7dc0d129e2c7927bfe6753e4398d11aac3a",
+        "adapters/equivariance.py": "8d31e6387a9bedc4ad180c8f0134b73c84796d47bd5caf2395b1d865d38777a8",
+        "adapters/est.py": "031a838a252b134c13548766e2ee395a7f3d6dc230bbbef6d26ca83f63dffd3c",
+        "adapters/potential.py": "dbe8643819560fc31005dade210c226afe222fb1267cd8cb9e09b5f452605825",
+        "application.py": "6b6accda6b024ed4c6404b1d8f35a60a73f970a14c0cf5285f5260e59859759e",
+        "catalog.py": "17f61c64924c2211798a7e41e6a4ff793ca8e69dad8281ec0813ec6b8d71d7aa",
+        "runner.py": "049093f68c7e4271f915846333dd74026df1d6d6c6a5235aee465d3487753083",
+        "worker.py": "42ef8f6091b1bf9875b6730afda0b383a5a0599d7b263c4cce8982a107ed27e2"
+      },
+      "cuda_visible_devices": "3",
+      "gpu_inventory": [
+        "0, NVIDIA H100 80GB HBM3, GPU-13222c8f-3c05-b93a-e9d6-1192c18a00ce, 570.211.01, 81559 MiB",
+        "1, NVIDIA H100 80GB HBM3, GPU-e7d1b5bc-5939-b204-406e-a57dd38b7341, 570.211.01, 81559 MiB",
+        "2, NVIDIA H100 80GB HBM3, GPU-3a6d868b-775e-3236-988f-2772678876f2, 570.211.01, 81559 MiB",
+        "3, NVIDIA H100 80GB HBM3, GPU-af44a7bc-24c0-45be-df6e-03f4c445c78d, 570.211.01, 81559 MiB",
+        "4, NVIDIA H100 80GB HBM3, GPU-e707ab0b-2342-526f-0993-e9e3af19dc14, 570.211.01, 81559 MiB",
+        "5, NVIDIA H100 80GB HBM3, GPU-5701253b-7aa2-4bb7-3b69-15e0e7e72186, 570.211.01, 81559 MiB",
+        "6, NVIDIA H100 80GB HBM3, GPU-2f01b286-0763-0b04-2983-bf4671be485b, 570.211.01, 81559 MiB",
+        "7, NVIDIA H100 80GB HBM3, GPU-f070b1c1-83b3-cc1e-3962-136b69446838, 570.211.01, 81559 MiB"
+      ]
+    },
+    "timestamp_utc": "2026-12-02T08:27:26.301249+00:00"
+  },
+  {
+    "timing": "synchronized host latency; setup, reference and snapshots excluded",
+    "warmup": 3,
+    "repeats": 10,
+    "atol": 1e-06,
+    "rtol": 1e-06,
+    "setup_ms": 1076.8452789634466,
+    "metadata": {
+      "backend": "cuest",
+      "operator": "jk_gradient",
+      "size": 1,
+      "nao": 7,
+      "basis": "sto-3g",
+      "dtype": "float64",
+      "device": "cuda:0",
+      "density_fitting": "weigend",
+      "jk_energy_weights": {
+        "j": 0.5,
+        "k": -0.25
+      },
+      "property_origin_bohr": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "multipole_orders": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    "validation": {
+      "passed": true,
+      "outputs": {
+        "jk_gradient": {
+          "shape": [
+            3,
+            3
+          ],
+          "reference_shape": [
+            3,
+            3
+          ],
+          "finite": true,
+          "passed": true,
+          "max_abs_error": 5.517518775199903e-09
+        }
+      }
+    },
+    "final_validation": {
+      "passed": true,
+      "outputs": {
+        "jk_gradient": {
+          "shape": [
+            3,
+            3
+          ],
+          "reference_shape": [
+            3,
+            3
+          ],
+          "finite": true,
+          "passed": true,
+          "max_abs_error": 5.517520551556743e-09
+        }
+      }
+    },
+    "samples_ms": [
+      6.305798073299229,
+      6.279524997808039,
+      6.287023075856268,
+      6.290592020377517,
+      6.282606045715511,
+      6.278358981944621,
+      6.275022053159773,
+      6.281337002292275,
+      6.267566001042724,
+      6.274114013649523
+    ],
+    "median_ms": 6.280431000050157,
+    "min_ms": 6.267566001042724,
+    "max_ms": 6.305798073299229,
+    "status": "passed",
+    "id": "est.jk_gradient",
+    "config": {
+      "suite": "est",
+      "size": 1,
+      "seed": 2026,
+      "dtype": "float64",
+      "device": "cuda:0",
+      "warmup": 3,
+      "repeats": 10,
+      "atol": 1e-06,
+      "rtol": 1e-06,
+      "timeout": 300,
+      "basis": "sto-3g"
+    },
+    "environment": {
+      "chembench": "0.1.0",
+      "python": "3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:21:38) [GCC 14.3.0]",
+      "platform": "Linux-5.15.0-156-generic-x86_64-with-glibc2.35",
+      "packages": {
+        "numpy": "2.5.5",
+        "cupy-cuda12x": "14.2.0",
+        "pyscf": "2.15.1"
+      },
+      "source_sha256": {
+        "__init__.py": "38a8934c4645ab20058cac98b0aaf24d1059b677527eabcdcab6ef86fdf0aee9",
+        "__main__.py": "e499a7e0c10af90159f93b82e3ecf792ecb768f1a008634945e79ca71b301e69",
+        "adapters/__init__.py": "1f49525df2154d048990dbcdaa54c7dc0d129e2c7927bfe6753e4398d11aac3a",
+        "adapters/equivariance.py": "8d31e6387a9bedc4ad180c8f0134b73c84796d47bd5caf2395b1d865d38777a8",
+        "adapters/est.py": "031a838a252b134c13548766e2ee395a7f3d6dc230bbbef6d26ca83f63dffd3c",
+        "adapters/potential.py": "dbe8643819560fc31005dade210c226afe222fb1267cd8cb9e09b5f452605825",
+        "application.py": "6b6accda6b024ed4c6404b1d8f35a60a73f970a14c0cf5285f5260e59859759e",
+        "catalog.py": "17f61c64924c2211798a7e41e6a4ff793ca8e69dad8281ec0813ec6b8d71d7aa",
+        "runner.py": "049093f68c7e4271f915846333dd74026df1d6d6c6a5235aee465d3487753083",
+        "worker.py": "42ef8f6091b1bf9875b6730afda0b383a5a0599d7b263c4cce8982a107ed27e2"
+      },
+      "cuda_visible_devices": "3",
+      "gpu_inventory": [
+        "0, NVIDIA H100 80GB HBM3, GPU-13222c8f-3c05-b93a-e9d6-1192c18a00ce, 570.211.01, 81559 MiB",
+        "1, NVIDIA H100 80GB HBM3, GPU-e7d1b5bc-5939-b204-406e-a57dd38b7341, 570.211.01, 81559 MiB",
+        "2, NVIDIA H100 80GB HBM3, GPU-3a6d868b-775e-3236-988f-2772678876f2, 570.211.01, 81559 MiB",
+        "3, NVIDIA H100 80GB HBM3, GPU-af44a7bc-24c0-45be-df6e-03f4c445c78d, 570.211.01, 81559 MiB",
+        "4, NVIDIA H100 80GB HBM3, GPU-e707ab0b-2342-526f-0993-e9e3af19dc14, 570.211.01, 81559 MiB",
+        "5, NVIDIA H100 80GB HBM3, GPU-5701253b-7aa2-4bb7-3b69-15e0e7e72186, 570.211.01, 81559 MiB",
+        "6, NVIDIA H100 80GB HBM3, GPU-2f01b286-0763-0b04-2983-bf4671be485b, 570.211.01, 81559 MiB",
+        "7, NVIDIA H100 80GB HBM3, GPU-f070b1c1-83b3-cc1e-3962-136b69446838, 570.211.01, 81559 MiB"
+      ]
+    },
+    "timestamp_utc": "2026-12-02T08:27:27.954898+00:00"
+  }
+]

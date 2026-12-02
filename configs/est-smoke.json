@@ -1,0 +1,11 @@
+{
+  "suite": "est",
+  "size": 1,
+  "basis": "sto-3g",
+  "dtype": "float64",
+  "device": "cuda:0",
+  "warmup": 3,
+  "repeats": 10,
+  "atol": 0.000001,
+  "rtol": 0.000001
+}
